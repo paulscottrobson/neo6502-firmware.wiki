@@ -1,5 +1,3 @@
-## Getting Started:
-
 The release files on the right contain eveything you need to get started:
 - documentation
 - samples and example code and explainers.
@@ -12,4 +10,8 @@ The release files on the right contain eveything you need to get started:
 	There are two uf2 images, one for the SDCard, one for the USBHub. The USBHub requires the USBKey be present.
 	So if you are just experimenting without storage, use firmware_sd.uf2
 
+## Note 2:
+If you are using the SD Card storage board made by Olimex, it requires the switches 2-4 on the B boards to be OFF. The 
+board is shipped with all switches set to 'on' (Switch 1 is the on board beeper). 
 
+Without this change the SD Card will not work (see the board manual page 12).
