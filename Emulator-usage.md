@@ -21,3 +21,8 @@ a break to debugger. The keys are :
 
 # Loading files
 This is handled under [[Cross Development]]
+
+# Local files
+The emulator does not have an SD Card or USB Key , so it simulates this with a directory called 'storage' which will be in the same directory as the one from where you run the emulator.
+
+Files such as graphics files should be stored here.
