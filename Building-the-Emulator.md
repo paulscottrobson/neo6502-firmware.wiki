@@ -1,5 +1,3 @@
-# Building emulators only
-
 ## Required software
 - build-essential (gcc compiler)
 - python3
