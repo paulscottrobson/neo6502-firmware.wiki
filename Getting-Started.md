@@ -7,8 +7,7 @@ The release files on the right contain eveything you need to get started:
 
 ## Note:
 
-	There are two uf2 images, one for the SDCard, one for the USBHub. The USBHub requires the USBKey be present.
-	So if you are just experimenting without storage, use firmware_sd.uf2
+There are two uf2 images, one for the SDCard, one for the USBHub. The USBHub requires the USBKey be present. So if you are just experimenting without storage, use firmware_sd.uf2
 
 ## Note 2:
 If you are using the SD Card storage board made by Olimex, it requires the switches 2-4 on the B boards to be OFF. The 
