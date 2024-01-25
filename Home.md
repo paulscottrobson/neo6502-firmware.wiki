@@ -4,34 +4,6 @@ Building the Emulators *only*
 It is possible to build the emulators only. This requires Python & PIL, and SDL2, but only the build option for the
 platform in question. This can be started by "make linux" or "make windows" from the root.
 
-Running the emulator / real hardware - keyboard development
------------------------------------------------------------
-There are pre-built emulators for Linux (Ubuntu) and Windows in the zip files. The Linux build requires SDL2.
-
-This has been tested and has held up so far. However, there may well be bugs. 
-
-So if you want to type code into the emulator, or the real machine, it's advisable that you save regularly and save to
-different file names (e.g.  myprog.001 myprog.002 etc.) just in case something goes awry. If it does, let me know.
-
-The SDCard seems more robust than the USB Key but my experience is if it works it always works. 
-
-If using the emulator be careful of the ESC key (which exits it) and the Function keys, which do debuggery things.
-
-Running the emulator - keys
----------------------------
-The emulator has a simple 65C02 debugger built in. This can be triggered from code using opcode $03, which causes 
-a break to debugger. The keys are :
-
-	ESC 	Exit emulator
-	TAB 	Shows current display when in debug mode
-	F1 		Reset CPU
-	F5 		Run
-	F6 		Break into debugger manually
-	F7 		Step
-	F8 		Step over
-	F9 		Set Breakpoint
-	0-9A-F 	Sets the current code address
-			(with shift pressed sets the current data address)
 
 Running the emulator - Cross Development
 ----------------------------------------
