@@ -1,4 +1,4 @@
-The release files on the right contain eveything you need to get started:
+The [release files](https://github.com/paulscottrobson/neo6502-firmware/releases) contain everything you need to get started:
 - documentation
 - samples and example code and explainers.
 - firmware for the RP 2040 with WozMon and BASIC for SDCard or USB Host.
