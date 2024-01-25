@@ -8,9 +8,19 @@ Welcome to the Neo6502 wiki. Useful places you may want to go
 * [[Building Firmware]]
 * [[Building the Emulator]]
 
-* [Web Page](http://www.neo6502.com)
+* [Neo 6502 Web Page](http://www.neo6502.com)
+* [Olimex Home Page](http://www.olimex.com)
+* [Neo6502 product page](https://www.olimex.com/Products/Retro-Computers/Neo6502/open-source-hardware)
+
+***
+
+![](https://github.com/OLIMEX/Neo6502/blob/main/DOCUMENTS/Neo6502-1.jpg)
+
+***
 
 ### My Development Environment
+
+People sometimes ask about this, so here it is.
 
 * Arch Linux
 * Sublime Text is the editor  
