@@ -1,4 +1,3 @@
-# Building:
 There is a pre-built version for both SD Cards and USB keys in the release. It is not necessary to build the hardware, but you can if you wish.
 
 ## Required software for building the firmware, emulators, everything :
