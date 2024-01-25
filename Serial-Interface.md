@@ -14,10 +14,10 @@ The Python script nxmit.zip allows transmission of tokenised BASIC, arbitrary da
 python nxmit.zip <port> <cmd list>
 	<port> is COM1 or /dev/ttyUSB0 or similar.
 	Commands supported are :
-		B:<file>		loads <file> as BASIC
-		G:<file>		loads <file> into Graphic Memory
-		F:<file>@<hex>		Loads <file> into CPU Memory at address <hex>
-		K:<text>		Push text into keyboard buffer. Use ! for return
+		b:<file>		loads <file> as BASIC
+		g:<file>		loads <file> into Graphic Memory
+		f:<file>@<hex>		Loads <file> into CPU Memory at address <hex>
+		k:<text>		Push text into keyboard buffer. Use ! for return
 ```
 
 A typical command would be
