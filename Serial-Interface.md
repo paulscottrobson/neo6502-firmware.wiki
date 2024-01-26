@@ -1,5 +1,10 @@
 ## Introduction
-Neo6502 supports a serial interface as a back door to the machine. It is accessible whenever the machine is waiting for a keypress. It allows the direct injection of code and data into program or graphic memory and the arbitrary insertion of keys into the keyboard buffer.
+Neo6502 supports a serial interface as a back door to the machine. It allows the direct injection of code and data into program or graphic memory and the arbitrary insertion of keys into the keyboard buffer.
+
+The original method of doing this in the keyboard input did not work on some machines. This has now been moved out. It can be started either by typing a / RETURN at the command line, or programmatically (see API pdf).
+
+So you could, for example, have a program loaded and run, and when you exit it switch back to 'upload' mode.
+
 ## Connections
 The easiest way to connect is via the UEXT port as per the Neo6502 manual, connecting the ground line to pin 2 and TXD and RXD to pins 3 and 4 (though at present the receive is not used). It currently operates at 460kbps which is pretty quick. 
 
