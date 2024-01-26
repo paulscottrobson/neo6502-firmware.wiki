@@ -5,6 +5,9 @@ The [release files](https://github.com/paulscottrobson/neo6502-firmware/releases
 - tools for cross development
 - Windows and Ubuntu emulators
 
+## About code
+
+I have used throughout '.bsc' for basic source, and '.bas' for tokenised files. You can only load in tokenised files at the moment.There are Python applications to convert between the two. It is possible to run .bas files on the emulator directly, or on the real machine by copying them to the USB or SD Card, or by using the [[Serial Interface]]
 ## What UF2 file to use:
 
 There are two uf2 images, one for the SDCard, one for the USBHub. The USBHub requires the USBKey be present. So if you are just experimenting without storage, use firmware_sd.uf2
