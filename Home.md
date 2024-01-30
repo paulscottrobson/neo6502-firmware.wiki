@@ -7,6 +7,7 @@ Welcome to the Neo6502 wiki. Useful places you may want to go
 * [[Building the Emulator]]
 * [[Serial Interface]]
 * [Neo 6502 Web Page](http://www.neo6502.com)
+* [Neo 6502 Demo Games repository](https://github.com/paulscottrobson/neo6502-games)
 * [Olimex Home Page](http://www.olimex.com)
 * [Neo6502 product page](https://www.olimex.com/Products/Retro-Computers/Neo6502/open-source-hardware)
 
