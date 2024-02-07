@@ -37,4 +37,4 @@ The following are available as command line options :+1:
 
 **cold warm exec** are used to run BASIC as Cold Start, Warm Start, or running the loaded program, and set the reset vector to $800, $803 and $806 respectively before the initial processor reset
 
-**run@(address)** sets the reset vector to an arbitrary address.
+**run@(address)** sets the reset vector to an arbitrary address (so run@803 is the same as 'warm')
