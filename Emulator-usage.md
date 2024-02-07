@@ -31,7 +31,7 @@ Files such as graphics files should be stored here.
 
 The following are available as command line options :+1: 
 
-**(filename)@(address)** loads a file to a given address in hexadecimal (e.g. code.bin@2000)
+**(filename)@(address)** loads a file to a given address in hexadecimal (e.g. code.bin@2000). The address FFFF is used to load a file into the graphics memory space if required
 
 **(filename)@(page)** loads a file at PAGE, which is the address where BASIC code is loaded (e.g. program.bas@page)
 
