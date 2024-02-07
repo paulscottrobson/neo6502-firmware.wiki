@@ -26,3 +26,15 @@ This is handled under [[Cross Development]]
 The emulator does not have an SD Card or USB Key , so it simulates this with a directory called 'storage' which will be in the same directory as the one from where you run the emulator.
 
 Files such as graphics files should be stored here.
+
+# Emulator Command Line options
+
+The following are available as command line options :+1: 
+
+**(filename)@(address)** loads a file to a given address in hexadecimal (e.g. code.bin@2000)
+
+**(filename)@(page)** loads a file at PAGE, which is the address where BASIC code is loaded (e.g. program.bas@page)
+
+**cold warm exec** are used to run BASIC as Cold Start, Warm Start, or running the loaded program, and set the reset vector to $800, $803 and $806 respectively before the initial processor reset
+
+**run@(address)** sets the reset vector to an arbitrary address.
