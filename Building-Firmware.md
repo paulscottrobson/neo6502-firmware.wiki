@@ -17,5 +17,5 @@ All of this software is freely available
 run:
 
 ``` 
-build_all.sh
+make
 
