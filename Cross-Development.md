@@ -12,16 +12,15 @@ the address BASIC expects to find the code in.
 	
 So to load and run a program use the following (adjusting for where you put the binaries) :
 
-`../bin/neo build/basic.bin@800  build/tokenised.dat@page exec`
+`../bin/neo  program.bas@page exec`
 
 Or in windows
 
-`..\bin\neo.exe build\basic.bin@800  build\tokenised.dat@page exec`
+`..\bin\neo.exe program.bas@page exec`
 
 This performs the following
 1. starts the emulator
-1. loads the BASIC interpreter to 00 (this is normally done by the monitor which is being skipped)
-1. loads the tokenised BASIC program to "page" (currently at 700 but changes as BASIC grows)
+1. loads the tokenised BASIC program to "page" (changes as BASIC grows)
 1. sets it to run 'exec' mode, so it auto runs when it starts.
 
 One can create an example BASIC program from a text equivalent (see the basic/code directory for many examples), this is done
@@ -29,7 +28,7 @@ with the makebasic.zip program which requires Python 3
 
 Something like 
 
-`python3 makebasic.zip build/source.txt -obuild/tokenised.dat`
+`python3 makebasic.zip source.txt -oprogram.bas
 
 this converts the file "source.txt" which is a basic source file in text form, line numbers optional to a tokenised program 
 which can be run as above.
