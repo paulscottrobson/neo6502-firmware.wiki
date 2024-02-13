@@ -9,10 +9,11 @@ All of this software is freely available
 - gcc-arm-none-eabi (gcc for ARM binaries)
 - 64tass (6502 assembler)
 - cmake
+- SDL2 development library
 - python3
-- Python Imaging Library / Pillow
-- Python Serial library
-- SDL2 development library.
+    - pillow
+    - gitpython
+    - pyserial (optional for uploading files via serial port, not needed to build)
 
 run:
 
