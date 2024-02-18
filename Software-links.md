@@ -1,2 +1,5 @@
-* [Neo 6502 Demo Games repository](https://github.com/paulscottrobson/neo6502-games)
+* [Dungeon Crawler by Omiq](https://github.com/omiq/neo6502-c/)
 * [Mad PASCAL Repository](https://github.com/tebe6502/Mad-Pascal)
+* [Neo 6502 Demo Games repository](https://github.com/paulscottrobson/neo6502-games)
+* [Sokoban by Tomasz Biela](https://github.com/zbyti/pikoban)
+* [Tetris by Bocianu](https://gitlab.com/bocianu/neo-tetris)
