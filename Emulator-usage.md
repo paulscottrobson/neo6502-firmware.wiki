@@ -19,6 +19,8 @@ a break to debugger. The keys are :
 - F9 Set Breakpoint
 - 0-9A-F Sets the current code address (with shift pressed sets the current data address)
 
+These keys can be disabled using the command 'keys' in the command line ; in this case Ctrl + ESC is required to exit the program.
+
 # Loading files
 This is handled under [[Cross Development]]
 
