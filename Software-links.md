@@ -4,3 +4,4 @@
 * [Neo 6502 BSIC Demo Games repository (Squash, Space Invaders, Galaxians, Frogger)](https://github.com/paulscottrobson/neo6502-games)
 * [Sokoban by zbyti](https://github.com/zbyti/pikoban)
 * [Tetris by Bocianu](https://gitlab.com/bocianu/neo-tetris)
+* [Zion Commander File Manager by Bocianu](https://gitlab.com/bocianu/zion-commander)
