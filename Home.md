@@ -11,7 +11,7 @@ Welcome to the Neo6502 wiki. Useful places you may want to go
 * [Olimex Home Page](http://www.olimex.com)
 * [Neo6502 product page](https://www.olimex.com/Products/Retro-Computers/Neo6502/open-source-hardware)
 * [[Software links]]
-
+* [[Using LLVM for MOS]]
 
 ***
 
