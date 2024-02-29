@@ -5,15 +5,17 @@ There is a pre-built version for both SD Cards and USB keys in the release. It i
 All of this software is freely available 
 
 - Pico SDK (Remember to set PICO_SDK_PATH to point where it's installed)
-- build-essential (gcc for linux binaries)
-- gcc-arm-none-eabi (gcc for ARM binaries)
+- 'build-essential', 'base-devel', or equivalent (GCC for *nix binaries)
+- 'x86_64-w64-mingw32-g++' or equivalent (GCC for windows binaries)
+- 'gcc-arm-none-eabi' (GCC for ARM binaries)
+- 'arm-none-eabi-newlib' (C stdlibs for bare-metal ARM target), 
 - 64tass (6502 assembler)
-- cmake
+- 'cmake'
 - SDL2 development library
-- python3
-    - pillow
-    - gitpython
-    - pyserial (optional for uploading files via serial port, not needed to build)
+- 'python3'
+    - 'pillow'
+    - 'gitpython'
+    - 'pyserial' (optional for uploading files via serial port, not needed to build)
 
 run:
 
