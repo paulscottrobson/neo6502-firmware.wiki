@@ -2,6 +2,7 @@
 * [Mad PASCAL Repository by Tomasz Biela](https://github.com/tebe6502/Mad-Pascal)
 * [TaliFORTH repository by Sam Colwell](https://github.com/SamCoVT/TaliForth2/blob/master-64tass/platform/platform-neo6502.asm)
 * [Neo 6502 BASIC Demo Games repository (Squash, Space Invaders, Galaxians, Frogger)](https://github.com/paulscottrobson/neo6502-games)
+* [PacMad by Bocianu](https://gitlab.com/bocianu/neo-pacmad)
 * [Sokoban by zbyti](https://github.com/zbyti/pikoban)
 * [Tetris by Bocianu](https://gitlab.com/bocianu/neo-tetris)
 * [Zion Commander File Manager by Bocianu](https://gitlab.com/bocianu/zion-commander)
