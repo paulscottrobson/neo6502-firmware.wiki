@@ -11,6 +11,7 @@ Welcome to the Neo6502 wiki. Useful places you may want to go
 * [Neo 6502 Web Page](http://www.neo6502.com)
 * [Olimex Home Page](http://www.olimex.com)
 * [Neo6502 product page](https://www.olimex.com/Products/Retro-Computers/Neo6502/open-source-hardware)
+* [Adding extra I/O ports](https://www.makerhacks.com/mcp23017/)
 * [[Software links]]
 
 ***
