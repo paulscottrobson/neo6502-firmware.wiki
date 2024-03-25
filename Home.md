@@ -5,6 +5,7 @@ Welcome to the Neo6502 wiki. Useful places you may want to go
 * [[Cross Development]]
 * [[Building Firmware]]
 * [[Building the Emulator]]
+* [[Autostarting programs]]
 * [[Serial Interface]]
 * [[Keyboard Locales]]
 * [[Using LLVM for MOS]]
