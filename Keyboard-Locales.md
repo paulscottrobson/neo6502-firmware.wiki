@@ -10,6 +10,6 @@ To create a locale , base it on the files at [https://github.com/paulscottrobson
 
 Either create it as a pull request or send it to me personally.
 
-The locale is set using the program config.bas or the locale "(name)" command
+The locale is set using the boot program autostart.bas or the locale "(name)" command
 
 **Note** at present we only support ASCII characters 32-127
