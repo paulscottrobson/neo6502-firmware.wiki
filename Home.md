@@ -7,6 +7,7 @@ Welcome to the Neo6502 wiki. Useful places you may want to go
 * [[Building the Emulator]]
 * [[Autostarting programs]]
 * [[Serial Interface]]
+* [[Mos Interface]]
 * [[Keyboard Locales]]
 * [[Using LLVM for MOS]]
 * [Neo 6502 Web Page](http://www.neo6502.com)
