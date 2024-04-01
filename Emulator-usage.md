@@ -35,8 +35,10 @@ The following are available as command line options :+1:
 
 **(filename)@(address)** loads a file to a given address in hexadecimal (e.g. code.bin@2000). The address FFFF is used to load a file into the graphics memory space if required
 
-**(filename)@(page)** loads a file at PAGE, which is the address where BASIC code is loaded (e.g. program.bas@page)
+**(filename)@page** loads a file at PAGE, which is the address where BASIC code is loaded (e.g. program.bas@page)
 
 **cold warm exec** are used to run BASIC as Cold Start, Warm Start, or running the loaded program, and set the reset vector to $800, $803 and $806 respectively before the initial processor reset
 
 **run@(address)** sets the reset vector to an arbitrary address (so run@803 is the same as 'warm')
+
+**path:(path)** sets the path where files are stored
