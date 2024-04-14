@@ -1,5 +1,5 @@
 * [Dungeon Crawler by Omiq](https://github.com/omiq/neo6502-c/)
-* [Eliza the Psychiatrists](https://github.com/erlendnagel/Neo6502-Eliza)
+* [Eliza the Psychiatrist](https://github.com/erlendnagel/Neo6502-Eliza)
 * [Mad PASCAL Repository by Tomasz Biela](https://github.com/tebe6502/Mad-Pascal)
 * [Neo 6502 BASIC Demo Games repository (Squash, Space Invaders, Galaxians, Frogger, Asteroids)](https://github.com/paulscottrobson/neo6502-games)
 * [PacMad by Bocianu](https://gitlab.com/bocianu/neo-pacmad)
