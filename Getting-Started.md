@@ -13,6 +13,7 @@ I have used throughout '.bsc' for basic source, and '.bas' for tokenised files. 
 There are two uf2 images, one for the SDCard, one for the USBHub. The USBHub requires the USBKey be present. So if you are just experimenting without storage, use firmware_sd.uf2
 
 ## Important for USB Key users:
+- The key needs to be formatted to FAT32. 
 - The USB version requires a USB key. (the SDCard one doesn't require an SD Card if you want to use it without storage)
 - Not all USB Hubs work. This is an RP2040 problem not a hardware/software design problem. A working hub chip has been identified, and most seem to work
 - The quality of the USB key seems to matter as well. I found an "Amazon Cheapie" would not work, but a higher quality Sandisk worked straight off. I suspect these two issues are related.
