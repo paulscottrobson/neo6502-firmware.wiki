@@ -42,3 +42,5 @@ The following are available as command line options :+1:
 **run@(address)** sets the reset vector to an arbitrary address (so run@803 is the same as 'warm')
 
 **path:(path)** sets the path where files are stored
+
+**keys** disables the debugger keys
