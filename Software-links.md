@@ -7,3 +7,4 @@
 * [TaliFORTH repository by Sam Colwell](https://github.com/SamCoVT/TaliForth2/blob/master-64tass/platform/platform-neo6502.asm)
 * [Tetris by Bocianu](https://gitlab.com/bocianu/neo-tetris)
 * [Zion Commander File Manager by Bocianu](https://gitlab.com/bocianu/zion-commander)
+* [Spoon - noe6502 sprite editor by Bocianu](https://gitlab.com/bocianu/neo-spoon)
