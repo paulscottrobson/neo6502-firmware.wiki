@@ -1,5 +1,3 @@
-
-# Mad-Pascal for Neo6502
 [Mad-Pascal](https://github.com/tebe6502/Mad-Pascal/releases) is a highly optimized and continuously developed cross-compiler for the Pascal language for the [6502](https://en.wikipedia.org/wiki/MOS_Technology_6502) family of processors. Initially created for the Atari platform, it has since been adapted for several other target platforms, including neo6502.
 
 Compilation to machine code is a two-step process. In the first step, the code is compiled to assembler source code compatible with the [MADS](https://github.com/tebe6502/Mad-Assembler/releases) assembler, and then the code is assembled into an executable machine code file.
