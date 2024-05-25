@@ -45,7 +45,7 @@ cd Mad-Pascal/src
 fpc -Mdelphi -vh -O3 mp.pas
 cp mp ..
 ```
-
+Be careful because the **-O3** parameter is an uppercase "o", not a zero.
 ## Writing Our First Program
 
 Now let's write our first Pascal program and save it in the project directory as `hello.pas`:
