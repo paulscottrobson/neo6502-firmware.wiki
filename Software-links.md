@@ -1,5 +1,6 @@
 * [Dungeon Crawler by Omiq](https://github.com/omiq/neo6502-c/)
 * [Eliza the Psychiatrist](https://github.com/erlendnagel/Neo6502-Eliza)
+* [Kulki puzzle game](https://gitlab.com/bocianu/neo-kulki/-/blob/main/kulki.pas?ref_type=heads)
 * [Mad PASCAL Repository by Tomasz Biela](https://github.com/tebe6502/Mad-Pascal)
 * [Mapper tilemap creator by Giovanni Pozzobon](https://github.com/giovannipozzobon/mapper)
 * [Neo 6502 BASIC Demo Games repository (Squash, Space Invaders, Galaxians, Frogger, Asteroids)](https://github.com/paulscottrobson/neo6502-games)
