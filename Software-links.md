@@ -5,6 +5,7 @@
 * [Mapper tilemap creator by Giovanni Pozzobon](https://github.com/giovannipozzobon/mapper)
 * [Neo 6502 BASIC Demo Games repository (Squash, Space Invaders, Galaxians, Frogger, Asteroids)](https://github.com/paulscottrobson/neo6502-games)
 * [PacMad by Bocianu](https://gitlab.com/bocianu/neo-pacmad)
+* [Power Bricks game](https://gitlab.com/bocianu/neo-power-bricks)
 * [Robotron 2084 by Paul Robson](https://github.com/paulscottrobson/neo-robotron)
 * [Sokoban by zbyti](https://github.com/zbyti/pikoban)
 * [TaliFORTH repository by Sam Colwell](https://github.com/SamCoVT/TaliForth2/blob/master-64tass/platform/platform-neo6502.asm)
